@@ -64,32 +64,36 @@ If you wish to give a round more time, you need to use the [time extension]() co
 
 
 ## Pairing Settings
+These settings adjust how pairings are made.
+Note that only `match-size` affects manual-match creation.
+All settings here must be prefixed with `pairings`.
+
 ### Match Size 
-This command adjust the number of player that will be in each new match.
+This command adjusts the number of players that will be in each new match.
 SquireBot will hold you to this even when manually creating matches.
 
 Note that for live tournaments, adjusting this will not affect any existing match.
 
  - Name: `match-size`
  - Examples:
-   - `!settings match-size 4`
-   - `!t settings match-size 4`
+   - `!settings pairings match-size 4`
+   - `!t settings pairings match-size 4`
 
 
 ### Repair Tolerance 
 This command adjusts the repair tolerance used when creating new pairings.
 
-What this tolerance is exactly is a bit techincal and varying a bit by algorithm.
+What this tolerance is exactly is a bit technical and varies a bit for each algorithm.
 For a full description, see the documentation [here]().
 In short, SquireBot doesn't repair players that have played against each other in other matches.
-This tolerance controls how many individual pairs of players are allowed to be repairs.
+This tolerance controls how many individual pairs of players are allowed to be repaired.
 For example, there are 6 unique two-player pairs in a four-player pod.
-If the tolerance is one, then one pair (say players A and B) are allowed to have played against each other before, but no other pair of player is allowed to.
+If the tolerance is one, then one pair (say players A and B) is allowed to have played against each other before, but no other pair of players is allowed to.
 
  - Name: `repair-tolerance`
  - Examples:
-   - `!settings repair-tolerance 0`
-   - `!t settings repair-tolerance 0`
+   - `!settings pairings repair-tolerance 0`
+   - `!t settings pairings repair-tolerance 0`
 
 
 ### Algorithm 
@@ -101,18 +105,18 @@ The effects of these algorithms can be subtle.
 
  - Name: `algorithm`
  - Examples:
-   - `!settings algorithm Branching`
-   - `!t settings algorithm Branching`
+   - `!settings pairings algorithm Branching`
+   - `!t settings pairings algorithm Branching`
 
 
 ### Swiss 
 There is currently only one Swiss pairing setting, `do-deckins`.
-When enabled, all players need to check-in after there last match is certified before the next round can be paired
+When enabled, all players need to check-in after their last match is certified before the next round can be paired
 
  - Name: `do-checkins`
  - Examples:
-   - `!settings swiss do-checkins false`
-   - `!t settings swiss do-checkins false`
+   - `!settings pairings swiss do-checkins false`
+   - `!t settings pairings swiss do-checkins false`
 
 
 ### Fluid
@@ -122,6 +126,8 @@ There are currently no fluid-specific settings.
 ## Scoring Settings
 Currently, SquireBot only supports "standard" scoring (similar to what you would see at most Magic tournaments).
 To read more about standard pairings, you about it [here]().
+
+Since more scoring types will be supported in the future, you must prefix all these commands with `scoring`.
 
 ### Match Points
 These commands adjust how many match points a match win, loss, and draw are worth.
@@ -185,6 +191,9 @@ These are "MWP", "GWP" which are "match win percentage" and "game win percentage
 
 
 ## Discord Settings
+These commands adjust discord integration settings.
+You need to prefix all these commands with `discord`.
+
 ### Pairings Channel
 This command adjusts which channel will be used for sending match information when a match is paired.
 
