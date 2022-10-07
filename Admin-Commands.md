@@ -4,7 +4,7 @@ These admin commands all need to be prefixed with `admin` or `a`.
 So, the shortest way to run any admin command is `!t a <command name>`.
 
 
-## Tournament Names
+### Tournament Names
 Just like with the other command categories, SquireBot tries to deduce what tournament you are talking about.
 Currently, SquireBot doesn't support assigning an admin to only certain tournaments, so if there are multiple live tournaments in your server, admins will have to provide the tournament name at the end of their commands.
 
