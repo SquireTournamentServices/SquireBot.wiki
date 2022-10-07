@@ -111,17 +111,19 @@ These two commands are used in fluid pairing tournaments (i.e. tournaments that 
 
 ### Match Result
 This command is used to record all the games that happen in a match.
-If you won a game, you simply need give the number of games that you won.
-If there were any draws, any player can spe
+If you won a game, you simply need to give the number of games that you won.
+If there were any draws, any player can give that number.
 
- - Name: `<name>`
- - Example: `!t <name>`
+ - Name: `match-result`
+ - Example: `!t match-result 2` (you won two games)
+ - Example: `!t match-result draw 1` (your match had 1 draw)
 
 
 ### Confirm Result
+Every match in SquireBot needs to be confirmed by all players.
+If you confirm the result of a match and then the match's result changes, your confirmation will be cleared.
 
-
- - Name: `<name>`
- - Example: `!t <name>`
+ - Name: `confirm-result`
+ - Example: `!t confirm-result`
 
 
